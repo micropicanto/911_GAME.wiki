@@ -5,7 +5,7 @@ This project is a Flappy Bird-inspired game where you control an airplane, navig
 
 * Objective: Fly the airplane through gaps between buildings to score points.
 * Features:
-* Smooth gameplay using Java’s Swing and AWT libraries.
-* Custom graphics with airplane and building images.
-* Tracks current and high scores.
+1.  Smooth gameplay using Java’s Swing and AWT libraries.
+1.  Custom graphics with airplane and building images.
+1.  Tracks current and high scores.
 
